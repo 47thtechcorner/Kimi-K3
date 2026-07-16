@@ -1,3 +1,10 @@
+<div align="center">
+  <a href="https://youtu.be/oFMflXi0PLQ">
+    <img src="https://img.youtube.com/vi/oFMflXi0PLQ/0.jpg" alt="Kimi K3: The 3 Trillion Open Source Coding King (Full Benchmarks and Test)">
+  </a>
+  <h3>📺 <a href="https://youtu.be/oFMflXi0PLQ">Watch the full tutorial on YouTube</a></h3>
+</div>
+
 # 💡 Kimi K3: A New Frontier of Intelligence (2.8T MoE Model)
 
 <p align="center">
